@@ -1,0 +1,217 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.9">
+  <diagram name="Risk Management Platform Architecture" id="architecture">
+    <mxGraphModel dx="2108" dy="1075" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Complete Risk Management Platform - System Architecture" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="400" y="20" width="800" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="layer1" value="PRESENTATION LAYER" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="40" y="80" width="1640" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard1" value="&lt;b&gt;Risk Dashboard&lt;/b&gt;&lt;br&gt;React/TypeScript&lt;br&gt;- Overview&lt;br&gt;- Real-time Metrics&lt;br&gt;- Activity Feed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=12;align=left;spacingLeft=10;" parent="layer1" vertex="1">
+          <mxGeometry x="20" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard2" value="&lt;b&gt;Data Catalog&lt;/b&gt;&lt;br&gt;React/TypeScript&lt;br&gt;- Asset Search&lt;br&gt;- Metadata Browser&lt;br&gt;- Quality Metrics" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=12;align=left;spacingLeft=10;" parent="layer1" vertex="1">
+          <mxGeometry x="220" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard3" value="&lt;b&gt;Model Registry&lt;/b&gt;&lt;br&gt;React/TypeScript&lt;br&gt;- Model Tracking&lt;br&gt;- Version Control&lt;br&gt;- Performance Metrics" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=12;align=left;spacingLeft=10;" parent="layer1" vertex="1">
+          <mxGeometry x="420" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard4" value="&lt;b&gt;Pipeline Manager&lt;/b&gt;&lt;br&gt;React/TypeScript&lt;br&gt;- Pipeline Status&lt;br&gt;- Execution Logs&lt;br&gt;- Schedule Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=12;align=left;spacingLeft=10;" parent="layer1" vertex="1">
+          <mxGeometry x="620" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard5" value="&lt;b&gt;Rule Engine UI&lt;/b&gt;&lt;br&gt;React/TypeScript&lt;br&gt;- Rule Configuration&lt;br&gt;- Effectiveness Tracking&lt;br&gt;- Decision Logs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=12;align=left;spacingLeft=10;" parent="layer1" vertex="1">
+          <mxGeometry x="820" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard6" value="&lt;b&gt;Lineage Viewer&lt;/b&gt;&lt;br&gt;React/TypeScript&lt;br&gt;- Data Flow Viz&lt;br&gt;- Impact Analysis&lt;br&gt;- Dependency Graph" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=12;align=left;spacingLeft=10;" parent="layer1" vertex="1">
+          <mxGeometry x="1020" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard7" value="&lt;b&gt;Risk Taxonomy&lt;/b&gt;&lt;br&gt;React/TypeScript&lt;br&gt;- Risk Categories&lt;br&gt;- Control Library&lt;br&gt;- Compliance Map" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=12;align=left;spacingLeft=10;" parent="layer1" vertex="1">
+          <mxGeometry x="1220" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="&lt;b&gt;Admin Console&lt;/b&gt;&lt;br&gt;React/TypeScript&lt;br&gt;- User Management&lt;br&gt;- Config Settings" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=12;align=left;spacingLeft=10;" parent="layer1" vertex="1">
+          <mxGeometry x="1420" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="layer2" value="API GATEWAY &amp; APPLICATION SERVICES" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="40" y="280" width="1640" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="apigateway" value="&lt;b&gt;API Gateway&lt;/b&gt;&lt;br&gt;FastAPI / Kong&lt;br&gt;- Authentication&lt;br&gt;- Rate Limiting&lt;br&gt;- Request Routing&lt;br&gt;- Load Balancing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer2" vertex="1">
+          <mxGeometry x="20" y="40" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="riskapi" value="&lt;b&gt;Risk Scoring Service&lt;/b&gt;&lt;br&gt;Python/FastAPI&lt;br&gt;- Fraud Detection&lt;br&gt;- KYC Scoring&lt;br&gt;- Risk Calculation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer2" vertex="1">
+          <mxGeometry x="370" y="40" width="180" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="mlapi" value="&lt;b&gt;ML Service&lt;/b&gt;&lt;br&gt;Python/FastAPI&lt;br&gt;- Model Serving&lt;br&gt;- Predictions&lt;br&gt;- Feature Engineering" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer2" vertex="1">
+          <mxGeometry x="580" y="40" width="180" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogapi" value="&lt;b&gt;Catalog Service&lt;/b&gt;&lt;br&gt;Python/FastAPI&lt;br&gt;- Asset Management&lt;br&gt;- Metadata API&lt;br&gt;- Search Index" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer2" vertex="1">
+          <mxGeometry x="790" y="40" width="180" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="pipelineapi" value="&lt;b&gt;Pipeline Service&lt;/b&gt;&lt;br&gt;Python/FastAPI&lt;br&gt;- Orchestration&lt;br&gt;- Status Tracking&lt;br&gt;- Job Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer2" vertex="1">
+          <mxGeometry x="1000" y="40" width="180" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ruleapi" value="&lt;b&gt;Rule Engine Service&lt;/b&gt;&lt;br&gt;Python/FastAPI&lt;br&gt;- Rule Evaluation&lt;br&gt;- Decision Making&lt;br&gt;- Action Execution" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer2" vertex="1">
+          <mxGeometry x="1210" y="40" width="180" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="taxonomyapi" value="&lt;b&gt;Taxonomy Service&lt;/b&gt;&lt;br&gt;Python/FastAPI&lt;br&gt;- Risk Categories&lt;br&gt;- Control Management&lt;br&gt;- Compliance Mapping" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer2" vertex="1">
+          <mxGeometry x="1420" y="40" width="180" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="layer3" value="DATA PROCESSING &amp; MACHINE LEARNING LAYER" style="swimlane;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="40" y="500" width="1640" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="airflow" value="&lt;b&gt;Apache Airflow&lt;/b&gt;&lt;br&gt;Workflow Orchestration&lt;br&gt;- DAG Management&lt;br&gt;- Task Scheduling&lt;br&gt;- Pipeline Execution&lt;br&gt;- Monitoring" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4c3;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;" parent="layer3" vertex="1">
+          <mxGeometry x="20" y="40" width="200" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="spark" value="&lt;b&gt;Apache Spark&lt;/b&gt;&lt;br&gt;Batch Processing&lt;br&gt;- Data Transformation&lt;br&gt;- Feature Engineering&lt;br&gt;- Aggregations&lt;br&gt;- ETL Jobs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4c3;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;" parent="layer3" vertex="1">
+          <mxGeometry x="240" y="40" width="200" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka" value="&lt;b&gt;Apache Kafka&lt;/b&gt;&lt;br&gt;Streaming Platform&lt;br&gt;- Real-time Events&lt;br&gt;- Message Queue&lt;br&gt;- Event Sourcing&lt;br&gt;- Stream Processing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4c3;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;" parent="layer3" vertex="1">
+          <mxGeometry x="480" y="40" width="200" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mlflow" value="&lt;b&gt;MLflow&lt;/b&gt;&lt;br&gt;ML Lifecycle&lt;br&gt;- Experiment Tracking&lt;br&gt;- Model Registry&lt;br&gt;- Model Versioning&lt;br&gt;- Deployment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer3" vertex="1">
+          <mxGeometry x="720" y="40" width="200" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mlmodels" value="&lt;b&gt;ML Models&lt;/b&gt;&lt;br&gt;scikit-learn&lt;br&gt;- Fraud Detection&lt;br&gt;- KYC Anomaly&lt;br&gt;- Counterfeit Detection&lt;br&gt;- Churn Prediction" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer3" vertex="1">
+          <mxGeometry x="960" y="40" width="200" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="featurestore" value="&lt;b&gt;Feature Store&lt;/b&gt;&lt;br&gt;Feast / Custom&lt;br&gt;- Feature Registry&lt;br&gt;- Online Features&lt;br&gt;- Offline Features&lt;br&gt;- Feature Serving" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer3" vertex="1">
+          <mxGeometry x="1200" y="40" width="200" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="datagenerator" value="&lt;b&gt;Data Generator&lt;/b&gt;&lt;br&gt;Python&lt;br&gt;- Synthetic Data&lt;br&gt;- Test Data&lt;br&gt;- Simulation&lt;br&gt;- 32K Records" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4c3;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;" parent="layer3" vertex="1">
+          <mxGeometry x="1440" y="40" width="160" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="layer4" value="DATA STORAGE LAYER" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=14;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="40" y="740" width="1640" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="postgres" value="&lt;b&gt;PostgreSQL&lt;/b&gt;&lt;br&gt;OLTP Database&lt;br&gt;- User Data&lt;br&gt;- Config Data&lt;br&gt;- Metadata&lt;br&gt;- Transaction Logs" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;flipH=0;" parent="layer4" vertex="1">
+          <mxGeometry x="20" y="40" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="bigquery" value="&lt;b&gt;BigQuery&lt;/b&gt;&lt;br&gt;Data Warehouse&lt;br&gt;- Analytics Data&lt;br&gt;- Historical Data&lt;br&gt;- Reporting&lt;br&gt;- OLAP Queries" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;flipH=0;" parent="layer4" vertex="1">
+          <mxGeometry x="203" y="40" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="pinot" value="&lt;b&gt;Apache Pinot&lt;/b&gt;&lt;br&gt;OLAP Database&lt;br&gt;- Real-time Analytics&lt;br&gt;- Fast Queries&lt;br&gt;- Metrics&lt;br&gt;- Dashboards" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;flipH=0;" parent="layer4" vertex="1">
+          <mxGeometry x="386" y="40" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="cassandra" value="&lt;b&gt;Cassandra&lt;/b&gt;&lt;br&gt;NoSQL Database&lt;br&gt;- Time Series Data&lt;br&gt;- High Write&lt;br&gt;- Distributed&lt;br&gt;- Event Logs" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;flipH=0;" parent="layer4" vertex="1">
+          <mxGeometry x="569" y="40" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="redis" value="&lt;b&gt;Redis&lt;/b&gt;&lt;br&gt;Cache &amp; Queue&lt;br&gt;- Session Cache&lt;br&gt;- Feature Cache&lt;br&gt;- Job Queue&lt;br&gt;- Pub/Sub" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;flipH=0;" parent="layer4" vertex="1">
+          <mxGeometry x="790" y="40" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="gcs" value="&lt;b&gt;Google Cloud Storage&lt;/b&gt;&lt;br&gt;Object Storage&lt;br&gt;- Raw Data Files&lt;br&gt;- Model Artifacts&lt;br&gt;- Backup Data&lt;br&gt;- Data Lake" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;flipH=0;" parent="layer4" vertex="1">
+          <mxGeometry x="1000" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="tigergraph" value="&lt;b&gt;TigerGraph&lt;/b&gt;&lt;br&gt;Graph Database&lt;br&gt;- Lineage Graph&lt;br&gt;- Relationships&lt;br&gt;- Network Analysis&lt;br&gt;- Entity Linking" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;flipH=0;" parent="layer4" vertex="1">
+          <mxGeometry x="1220" y="40" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="elasticsearch" value="&lt;b&gt;Elasticsearch&lt;/b&gt;&lt;br&gt;Search Engine&lt;br&gt;- Full-text Search&lt;br&gt;- Catalog Search&lt;br&gt;- Log Search&lt;br&gt;- Indexing" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;flipH=0;" parent="layer4" vertex="1">
+          <mxGeometry x="1450" y="40" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="layer5" value="MONITORING, OBSERVABILITY &amp; GOVERNANCE" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="40" y="940" width="1640" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="prometheus" value="&lt;b&gt;Prometheus&lt;/b&gt;&lt;br&gt;Metrics Collection&lt;br&gt;- System Metrics&lt;br&gt;- API Metrics&lt;br&gt;- Model Metrics&lt;br&gt;- Alerts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer5" vertex="1">
+          <mxGeometry x="20" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="grafana" value="&lt;b&gt;Grafana&lt;/b&gt;&lt;br&gt;Visualization&lt;br&gt;- Dashboards&lt;br&gt;- Charts&lt;br&gt;- Alerts UI&lt;br&gt;- Reports" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer5" vertex="1">
+          <mxGeometry x="220" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="elk" value="&lt;b&gt;ELK Stack&lt;/b&gt;&lt;br&gt;Log Management&lt;br&gt;- Log Aggregation&lt;br&gt;- Log Search&lt;br&gt;- Log Analysis&lt;br&gt;- Kibana Dashboards" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer5" vertex="1">
+          <mxGeometry x="420" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dataquality" value="&lt;b&gt;Data Quality&lt;/b&gt;&lt;br&gt;Great Expectations&lt;br&gt;- Validation Rules&lt;br&gt;- Quality Checks&lt;br&gt;- Anomaly Detection&lt;br&gt;- Reports" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer5" vertex="1">
+          <mxGeometry x="620" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="lineage" value="&lt;b&gt;Data Lineage&lt;/b&gt;&lt;br&gt;OpenLineage&lt;br&gt;- Lineage Tracking&lt;br&gt;- Impact Analysis&lt;br&gt;- Dependency Graph&lt;br&gt;- Provenance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer5" vertex="1">
+          <mxGeometry x="820" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="modeldrift" value="&lt;b&gt;Model Monitoring&lt;/b&gt;&lt;br&gt;Evidently AI&lt;br&gt;- Drift Detection&lt;br&gt;- Performance Tracking&lt;br&gt;- Data Quality&lt;br&gt;- Alerts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer5" vertex="1">
+          <mxGeometry x="1020" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="compliance" value="&lt;b&gt;Compliance Engine&lt;/b&gt;&lt;br&gt;Custom Service&lt;br&gt;- GDPR Checks&lt;br&gt;- PCI DSS&lt;br&gt;- AML/KYC&lt;br&gt;- Audit Logs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer5" vertex="1">
+          <mxGeometry x="1220" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="alerting" value="&lt;b&gt;Alerting&lt;/b&gt;&lt;br&gt;PagerDuty/Slack&lt;br&gt;- Incident Alerts&lt;br&gt;- SLA Alerts&lt;br&gt;- Notifications&lt;br&gt;- Escalations" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" parent="layer5" vertex="1">
+          <mxGeometry x="1420" y="40" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="layer6" value="EXTERNAL SYSTEMS &amp; INTEGRATIONS" style="swimlane;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#82b366;fontSize=14;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="40" y="1140" width="1640" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" value="&lt;b&gt;Payment Gateway&lt;/b&gt;&lt;br&gt;Stripe/PayPal&lt;br&gt;- Transaction Data&lt;br&gt;- Payment Events" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer6" vertex="1">
+          <mxGeometry x="20" y="40" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kyc" value="&lt;b&gt;KYC Provider&lt;/b&gt;&lt;br&gt;Jumio/Onfido&lt;br&gt;- Identity Verification&lt;br&gt;- Document Check" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer6" vertex="1">
+          <mxGeometry x="220" y="40" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="fraud" value="&lt;b&gt;Fraud Detection&lt;/b&gt;&lt;br&gt;Sift/Forter&lt;br&gt;- Fraud Signals&lt;br&gt;- Device Fingerprinting" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer6" vertex="1">
+          <mxGeometry x="420" y="40" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="email" value="&lt;b&gt;Email Service&lt;/b&gt;&lt;br&gt;SendGrid/SES&lt;br&gt;- Notifications&lt;br&gt;- Alerts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer6" vertex="1">
+          <mxGeometry x="620" y="40" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="sms" value="&lt;b&gt;SMS Service&lt;/b&gt;&lt;br&gt;Twilio&lt;br&gt;- SMS Alerts&lt;br&gt;- OTP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer6" vertex="1">
+          <mxGeometry x="820" y="40" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="crm" value="&lt;b&gt;CRM System&lt;/b&gt;&lt;br&gt;Salesforce&lt;br&gt;- Customer Data&lt;br&gt;- Case Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer6" vertex="1">
+          <mxGeometry x="1020" y="40" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="datawarehouse" value="&lt;b&gt;Data Warehouse&lt;/b&gt;&lt;br&gt;Snowflake/Redshift&lt;br&gt;- Historical Data&lt;br&gt;- Analytics" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer6" vertex="1">
+          <mxGeometry x="1220" y="40" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="api3rd" value="&lt;b&gt;3rd Party APIs&lt;/b&gt;&lt;br&gt;Various&lt;br&gt;- Data Enrichment&lt;br&gt;- Services" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" parent="layer6" vertex="1">
+          <mxGeometry x="1420" y="40" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B85450;" parent="1" source="apigateway" target="riskapi" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#D6B656;" parent="1" source="riskapi" target="kafka" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;" parent="1" source="spark" target="bigquery" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;" parent="1" source="kafka" target="cassandra" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;" parent="1" source="airflow" target="postgres" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B85450;dashed=1;" parent="1" source="postgres" target="prometheus" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#B85450;dashed=1;" parent="1" source="bigquery" target="grafana" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="LEGEND" style="swimlane;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1700" y="80" width="240" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="legend1" value="Frontend / UI Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=10;" parent="legend" vertex="1">
+          <mxGeometry x="10" y="30" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend2" value="API / Service Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" parent="legend" vertex="1">
+          <mxGeometry x="10" y="65" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend3" value="Processing / ML Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4c3;strokeColor=#d6b656;fontSize=10;" parent="legend" vertex="1">
+          <mxGeometry x="10" y="100" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend4" value="Storage Layer" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=5;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" parent="legend" vertex="1">
+          <mxGeometry x="10" y="135" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend5" value="Monitoring / Governance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=10;" parent="legend" vertex="1">
+          <mxGeometry x="10" y="170" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend6" value="External Systems" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" parent="legend" vertex="1">
+          <mxGeometry x="10" y="205" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend7" value="——— Data Flow" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" parent="legend" vertex="1">
+          <mxGeometry x="10" y="240" width="220" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend8" value="- - - - - Control Flow" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" parent="legend" vertex="1">
+          <mxGeometry x="10" y="260" width="220" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
